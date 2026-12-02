@@ -1,250 +1,118 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Paintlet Support</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background:
-        radial-gradient(circle at 20% 10%, rgba(255, 58, 180, 0.28), transparent 30%),
-        radial-gradient(circle at 80% 15%, rgba(255, 167, 38, 0.22), transparent 28%),
-        radial-gradient(circle at 50% 90%, rgba(0, 210, 255, 0.30), transparent 35%),
-        linear-gradient(135deg, #06111f 0%, #07233d 34%, #073f5f 68%, #071522 100%);
-      color: #ffffff;
-      overflow-x: hidden;
-    }
-
-    .container {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 56px 22px;
-    }
-
-    .card {
-      width: 100%;
-      background: rgba(5, 18, 34, 0.78);
-      border: 1px solid rgba(52, 216, 255, 0.24);
-      border-radius: 30px;
-      padding: 36px;
-      box-shadow:
-        0 24px 70px rgba(0, 0, 0, 0.38),
-        0 0 42px rgba(0, 210, 255, 0.10);
-      backdrop-filter: blur(16px);
-      overflow: hidden;
-    }
-
-    .icon-wrap {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-
-    .app-icon {
-      width: 142px;
-      height: 142px;
-      border-radius: 34px;
-      box-shadow:
-        0 18px 48px rgba(0, 0, 0, 0.50),
-        0 0 35px rgba(0, 210, 255, 0.22);
-    }
-
-    .badge {
-      display: block;
-      width: fit-content;
-      margin: 0 auto 18px;
-      padding: 9px 16px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, rgba(0, 210, 255, 0.22), rgba(255, 58, 180, 0.18));
-      border: 1px solid rgba(255, 255, 255, 0.20);
-      font-weight: 700;
-      letter-spacing: 0.2px;
-    }
-
-    h1 {
-      font-size: clamp(42px, 7vw, 72px);
-      margin: 0 0 14px;
-      text-align: center;
-      line-height: 1.05;
-    }
-
-    .intro {
-      max-width: 760px;
-      margin: 0 auto;
-      text-align: center;
-      font-size: 18px;
-      line-height: 1.7;
-      color: rgba(255, 255, 255, 0.88);
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin: 30px 0 6px;
-    }
-
-    .stat {
-      padding: 16px 12px;
-      text-align: center;
-      border-radius: 20px;
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 22px;
-      margin-bottom: 4px;
-      color: #42e3ff;
-    }
-
-    .stat span {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.72);
-    }
-
-    h2 {
-      margin-top: 34px;
-      font-size: 24px;
-      color: #42e3ff;
-    }
-
-    p, li {
-      font-size: 17px;
-      line-height: 1.65;
-      color: rgba(255, 255, 255, 0.86);
-    }
-
-    ul {
-      padding-left: 22px;
-    }
-
-    a {
-      color: #ffcb4d;
-      font-weight: 800;
-      text-decoration: none;
-      word-break: break-word;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .footer {
-      margin-top: 30px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.13);
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.62);
-      text-align: center;
-    }
-
-    @media (max-width: 720px) {
-      .container {
-        padding: 32px 14px;
-      }
-
-      .card {
-        padding: 26px 20px;
-        border-radius: 24px;
-      }
-
-      .app-icon {
-        width: 118px;
-        height: 118px;
-        border-radius: 28px;
-      }
-
-      .stats {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .intro {
-        font-size: 16px;
-      }
-
-      p, li {
-        font-size: 16px;
-      }
-    }
-  </style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170f32">
+  <meta name="description" content="Paintlet is a paint sorting puzzle with 2,000 classic levels and 2,000 Paint Cauldron challenges. Explore the Workshop, complete paintings, and get help.">
+  <meta property="og:title" content="Paintlet · Paint Sort Puzzle">
+  <meta property="og:description" content="Sort paint, fill tubes, and bring paintings to life across two game modes.">
+  <meta property="og:image" content="https://karaalece1-art.github.io/paintlet-support/assets/paintlet-splash.webp">
+  <link rel="canonical" href="https://karaalece1-art.github.io/paintlet-support/">
+  <link rel="icon" type="image/png" href="assets/paintlet-icon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Paintlet · Paint Sort Puzzle</title>
 </head>
-
 <body>
-  <main class="container">
-    <section class="card">
-      <div class="icon-wrap">
-        <img src="app_icon.png" alt="Paintlet App Icon" class="app-icon" />
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <nav class="wrap nav-row" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/paintlet-icon.png" width="44" height="44" alt="">Paintlet</a>
+      <div class="nav-links">
+        <a href="#how-to-play">How to play</a>
+        <a href="#features">Features</a>
+        <a href="#support">Support</a>
+        <a href="privacy.html">Privacy</a>
       </div>
+    </nav>
+  </header>
 
-```
-  <div class="badge">Official App Support</div>
-  <h1>Paintlet</h1>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="game-title">
+      <div>
+        <h1 id="game-title">Paintlet <span>Paint Sort Puzzle</span></h1>
+        <p>Pour paint from tube to tube until every tube holds a single color. Explore the Workshop, fill the giant tube in Paint Cauldron, and bring paintings to life in your Gallery.</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.apple.com/app/id6785074938">App Store</a>
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play</a>
+        </div>
+        <ul class="stats">
+          <li><strong>4,000</strong><span>Levels across two modes</span></li>
+          <li><strong>20</strong><span>Classic worlds</span></li>
+          <li><strong>7</strong><span>Languages</span></li>
+        </ul>
+      </div>
+      <figure class="splash-frame">
+        <img src="assets/paintlet-splash.webp" width="852" height="1846" fetchpriority="high" alt="Paintlet splash artwork with glossy rainbow paint pouring into a toy palette">
+      </figure>
+    </section>
 
-  <p class="intro">
-    Welcome to the official support page for Paintlet. If you need assistance with gameplay,
-    purchases, rewards, ads, level progress, or technical issues, please contact us using the information below.
-  </p>
+    <section id="how-to-play" class="wrap section">
+      <h2>How to play</h2>
+      <ol class="steps">
+        <li class="step"><h3>Pick a tube</h3><p>Tap a tube to select its top color.</p></li>
+        <li class="step"><h3>Find a place to pour</h3><p>Choose an empty tube or one with the same color on top and enough space.</p></li>
+        <li class="step"><h3>Complete the board</h3><p>Keep pouring until all the paint is grouped into single-color tubes.</p></li>
+        <li class="step"><h3>Use a helper</h3><p>Get a hint, undo a move, shuffle, or add a tube when you need more room.</p></li>
+      </ol>
+    </section>
 
-  <div class="stats">
-    <div class="stat">
-      <strong>400+</strong>
-      <span>Levels</span>
-    </div>
-    <div class="stat">
-      <strong>Color</strong>
-      <span>Sorting</span>
-    </div>
-    <div class="stat">
-      <strong>Daily</strong>
-      <span>Rewards</span>
-    </div>
-    <div class="stat">
-      <strong>Offline</strong>
-      <span>Playable</span>
-    </div>
-  </div>
+    <section id="features" class="wrap section">
+      <h2>Explore the Workshop</h2>
+      <div class="grid">
+        <article class="card"><img class="card-icon" src="assets/tubes.png" width="66" height="66" loading="lazy" alt=""><h3>Classic mode</h3><p>Sort your way through 2,000 levels and 20 themed worlds. Watch for hidden paint and other obstacles.</p></article>
+        <article class="card"><img class="card-icon mode-icon" src="assets/cauldron.jpg" width="66" height="66" loading="lazy" alt=""><h3>Paint Cauldron</h3><p>Play 2,000 more levels. Collect one color from the side tubes to fill the large tube in the center.</p></article>
+        <article class="card"><img class="card-icon" src="assets/collection.png" width="66" height="66" loading="lazy" alt=""><h3>Living Paintings</h3><p>Color in a painting as you progress through a world, then display the completed work in your Gallery.</p></article>
+        <article class="card"><img class="card-icon" src="assets/cities.png" width="66" height="66" loading="lazy" alt=""><h3>Premium journeys</h3><p>Visit Cities, Museums, and Countries for distinct rules and artwork. Try the opening levels before buying a route.</p></article>
+        <article class="card"><img class="card-icon" src="assets/daily.png" width="66" height="66" loading="lazy" alt=""><h3>Daily tasks</h3><p>Take on five tasks each day and collect rewards as you play.</p></article>
+        <article class="card"><img class="card-icon" src="assets/atelier.png" width="66" height="66" loading="lazy" alt=""><h3>World map</h3><p>See your progress in the Workshop and open the map for each world.</p></article>
+      </div>
+    </section>
 
-  <h2>Contact Support</h2>
-  <p>
-    For support requests, please email us at:
-    <br />
-    <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a>
-  </p>
+    <section class="wrap section" aria-labelledby="languages-title">
+      <h2 id="languages-title">Available in seven languages</h2>
+      <ul class="language-list">
+        <li lang="en">English</li><li lang="tr">Türkçe</li><li lang="de">Deutsch</li><li lang="fr">Français</li>
+        <li lang="es">Español</li><li lang="pt-BR">Português (Brasil)</li><li lang="ja">日本語</li>
+      </ul>
+    </section>
 
-  <h2>Frequently Asked Questions</h2>
-  <ul>
-    <li><strong>Purchases:</strong> If an in-app purchase does not appear immediately, please restart the app and try restoring purchases.</li>
-    <li><strong>Ads:</strong> Rewarded ads and interstitial ads depend on availability and may not always be shown.</li>
-    <li><strong>Progress:</strong> If you experience level or progress-related issues, contact us with your device model and iOS version.</li>
-    <li><strong>Gameplay:</strong> Paintlet includes color sorting puzzles, hidden paint mechanics, boosters, daily rewards, and premium worlds.</li>
-  </ul>
-
-  <h2>Privacy Policy</h2>
-  <p>
-    You can review our privacy policy here:
-    <br />
-    <a href="./privacy.html">Paintlet Privacy Policy</a>
-  </p>
-
-  <h2>Developer</h2>
-  <p>Deniz Ece Karaal Işıloğlu</p>
-
-  <p class="footer">
-    © 2026 Paintlet. All rights reserved.
-  </p>
-</section>
-```
-
+    <section id="support" class="wrap section">
+      <h2>Help &amp; support</h2>
+      <div class="faq">
+        <details>
+          <summary>How do I restore a purchase?</summary>
+          <p>Open the in-game Shop and select <strong>Restore Purchases</strong> while signed in to the store account you used to buy it. This can restore eligible purchases such as ad-free play and premium routes. Coin packs are consumable and are handled separately from purchase restoration.</p>
+        </details>
+        <details>
+          <summary>Can I move my progress to another device?</summary>
+          <p>On supported versions, use the same iCloud account on iOS or Google Play Games profile on Android. Cloud saves restore on the same platform when they are available. Your progress also saves on your device.</p>
+        </details>
+        <details>
+          <summary>What does ad-free play remove?</summary>
+          <p>It removes ads between levels. Optional reward videos remain available when you choose to watch them.</p>
+        </details>
+        <details>
+          <summary>Can I play without a connection?</summary>
+          <p>You can play puzzles offline. Purchases, ads and cloud sync need an internet connection.</p>
+        </details>
+      </div>
+      <div class="support-box">
+        <h2>Contact support</h2>
+        <p>Include your device model, game version and the level number if it helps describe the issue.</p>
+        <div class="actions">
+          <a class="button primary" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">Email support</a>
+          <a class="button" href="privacy.html">Privacy policy</a>
+        </div>
+      </div>
+    </section>
   </main>
+  <footer>
+    <div class="wrap footer-row">
+      <span>© 2026 Paintlet · Can Can Studio</span>
+      <div class="footer-links"><a href="#support">Support</a><a href="privacy.html">Privacy policy</a></div>
+    </div>
+  </footer>
 </body>
 </html>
