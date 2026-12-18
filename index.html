@@ -1,118 +1,627 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#170f32">
-  <meta name="description" content="Paintlet is a paint sorting puzzle with 2,000 classic levels and 2,000 Paint Cauldron challenges. Explore the Workshop, complete paintings, and get help.">
-  <meta property="og:title" content="Paintlet · Paint Sort Puzzle">
-  <meta property="og:description" content="Sort paint, fill tubes, and bring paintings to life across two game modes.">
-  <meta property="og:image" content="https://karaalece1-art.github.io/paintlet-support/assets/paintlet-splash.webp">
-  <link rel="canonical" href="https://karaalece1-art.github.io/paintlet-support/">
-  <link rel="icon" type="image/png" href="assets/paintlet-icon.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <title>Paintlet · Paint Sort Puzzle</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#110931">
+<title>Paintlet · Play guide &amp; support</title>
+<meta name="description" content="Paintlet 1.1.0 game guide and support. Explore 10,000 levels across five modes in 20 languages, restore purchases and get help with cloud saves.">
+<meta property="og:title" content="Paintlet · Play guide &amp; support">
+<meta property="og:description" content="Paintlet 1.1.0 game guide and support. Explore 10,000 levels across five modes in 20 languages, restore purchases and get help with cloud saves.">
+<meta property="og:image" content="https://karaalece1-art.github.io/paintlet-support/assets/paintlet-icon.png">
+<link rel="canonical" href="https://karaalece1-art.github.io/paintlet-support/">
+<link rel="icon" href="assets/paintlet-icon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=110">
+<script src="language.js?v=110" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <nav class="wrap nav-row" aria-label="Main">
-      <a class="brand" href="./"><img src="assets/paintlet-icon.png" width="44" height="44" alt="">Paintlet</a>
-      <div class="nav-links">
-        <a href="#how-to-play">How to play</a>
-        <a href="#features">Features</a>
-        <a href="#support">Support</a>
-        <a href="privacy.html">Privacy</a>
-      </div>
-    </nav>
-  </header>
+<header>
+<a class="brand" href="./"><img src="assets/paintlet-icon.png" width="44" height="44" alt="">Paintlet</a>
+<label hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12H22"/></svg><select aria-label="Language"><option value="en" lang="en" dir="auto">English</option><option value="tr" lang="tr" dir="auto">Türkçe</option><option value="es" lang="es" dir="auto">Español</option><option value="ja" lang="ja" dir="auto">日本語</option><option value="de" lang="de" dir="auto">Deutsch</option><option value="fr" lang="fr" dir="auto">Français</option><option value="pt" lang="pt" dir="auto">Português (Portugal)</option><option value="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</option><option value="ko" lang="ko" dir="auto">한국어</option><option value="it" lang="it" dir="auto">Italiano</option><option value="ru" lang="ru" dir="auto">Русский</option><option value="zh-Hans" lang="zh-Hans" dir="auto">简体中文</option><option value="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</option><option value="ar" lang="ar" dir="auto">العربية</option><option value="nl" lang="nl" dir="auto">Nederlands</option><option value="pl" lang="pl" dir="auto">Polski</option><option value="sv" lang="sv" dir="auto">Svenska</option><option value="id" lang="id" dir="auto">Bahasa Indonesia</option><option value="vi" lang="vi" dir="auto">Tiếng Việt</option><option value="th" lang="th" dir="auto">ไทย</option></select></label>
+</header>
+<noscript><nav><a href="#en" lang="en" dir="auto">English</a> <a href="#tr" lang="tr" dir="auto">Türkçe</a> <a href="#es" lang="es" dir="auto">Español</a> <a href="#ja" lang="ja" dir="auto">日本語</a> <a href="#de" lang="de" dir="auto">Deutsch</a> <a href="#fr" lang="fr" dir="auto">Français</a> <a href="#pt" lang="pt" dir="auto">Português (Portugal)</a> <a href="#pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a> <a href="#ko" lang="ko" dir="auto">한국어</a> <a href="#it" lang="it" dir="auto">Italiano</a> <a href="#ru" lang="ru" dir="auto">Русский</a> <a href="#zh-Hans" lang="zh-Hans" dir="auto">简体中文</a> <a href="#zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a> <a href="#ar" lang="ar" dir="auto">العربية</a> <a href="#nl" lang="nl" dir="auto">Nederlands</a> <a href="#pl" lang="pl" dir="auto">Polski</a> <a href="#sv" lang="sv" dir="auto">Svenska</a> <a href="#id" lang="id" dir="auto">Bahasa Indonesia</a> <a href="#vi" lang="vi" dir="auto">Tiếng Việt</a> <a href="#th" lang="th" dir="auto">ไทย</a></nav></noscript>
+<main id="main">
 
-  <main id="main">
-    <section class="wrap hero" aria-labelledby="game-title">
-      <div>
-        <h1 id="game-title">Paintlet <span>Paint Sort Puzzle</span></h1>
-        <p>Pour paint from tube to tube until every tube holds a single color. Explore the Workshop, fill the giant tube in Paint Cauldron, and bring paintings to life in your Gallery.</p>
-        <div class="actions">
-          <a class="button primary" href="https://apps.apple.com/app/id6785074938">App Store</a>
-          <a class="button" href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play</a>
-        </div>
-        <ul class="stats">
-          <li><strong>4,000</strong><span>Levels across two modes</span></li>
-          <li><strong>20</strong><span>Classic worlds</span></li>
-          <li><strong>7</strong><span>Languages</span></li>
-        </ul>
-      </div>
-      <figure class="splash-frame">
-        <img src="assets/paintlet-splash.webp" width="852" height="1846" fetchpriority="high" alt="Paintlet splash artwork with glossy rainbow paint pouring into a toy palette">
-      </figure>
-    </section>
+<article id="en" lang="en" dir="ltr" data-language="Languages">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Play guide</h1>
+<ul><li><strong>10,000</strong>Levels</li><li><strong>5</strong>Game Modes</li><li><strong>20</strong>Languages</li></ul>
+<div class="actions"><a class="primary" href="#support-en">Support</a><a href="privacy.html#en">Privacy policy</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-en">
+<h2>Game Modes</h2><p>2,000 levels per mode. Reach the levels below in Classic to unlock the other modes.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Classic</h3><b>20 worlds</b><p>Move the top paint to an empty tube or onto matching paint. Sort each color into its own tube. If you get stuck, try a hint or undo your last move.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Paint Cauldron</h3><b>Unlocks at level 50 in the main game</b><p>Fill the large center tube with a single color from the side tubes.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Color Balance</h3><b>Unlocks at level 100 in the main game</b><p>Pick a tube and tap its matching cup. Keep the two fill levels close.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Spinning Palette</h3><b>Unlocks at level 150 in the main game</b><p>Select a tube and turn its matching well under the nozzle.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Paint Paths</h3><b>Unlocks at level 200 in the main game</b><p>Turn the valves, then tap a source tube to send its paint.</p></div></div>
+</div></section>
+<section class="help" id="support-en"><div><h2>Support</h2>
+<details><summary>Where are the premium worlds?</summary><p>Open the crowned globe on the home screen for Cities, Museums and Countries. These extra journeys are separate from the 10,000 levels.</p></details>
+<details><summary>How do I restore purchases?</summary><p>Use the original store account and choose Restore Purchases in the Shop. Eligible purchases include ad-free play and premium worlds. Consumable coin packs cannot be restored here.</p></details>
+<details><summary>Can I change devices?</summary><p>Use the same iCloud account on iOS or Play Games profile on Android. Available cloud saves include progress in all five modes. Transfers between platforms are not supported.</p></details>
+<details><summary>What does ad-free play remove?</summary><p>It removes ads between levels. You can still choose to watch videos for rewards.</p></details>
+<details><summary>Can I play offline?</summary><p>Yes. Purchases, ads and cloud sync need an internet connection.</p></details>
+<details><summary>What can I do between levels?</summary><p>Track your world map in the Workshop, finish paintings for your Gallery and collect rewards from five daily tasks.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Contact support</h2><p>Include your device model, game version, mode and level number.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#en">Privacy policy</a></footer>
+</article>
 
-    <section id="how-to-play" class="wrap section">
-      <h2>How to play</h2>
-      <ol class="steps">
-        <li class="step"><h3>Pick a tube</h3><p>Tap a tube to select its top color.</p></li>
-        <li class="step"><h3>Find a place to pour</h3><p>Choose an empty tube or one with the same color on top and enough space.</p></li>
-        <li class="step"><h3>Complete the board</h3><p>Keep pouring until all the paint is grouped into single-color tubes.</p></li>
-        <li class="step"><h3>Use a helper</h3><p>Get a hint, undo a move, shuffle, or add a tube when you need more room.</p></li>
-      </ol>
-    </section>
+<article id="tr" lang="tr" dir="ltr" data-language="Dil">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Oyun rehberi</h1>
+<ul><li><strong>10.000</strong>Seviye</li><li><strong>5</strong>Oyun Modu</li><li><strong>20</strong>Dil</li></ul>
+<div class="actions"><a class="primary" href="#support-tr">Destek</a><a href="privacy.html#tr">Gizlilik politikası</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-tr">
+<h2>Oyun Modları</h2><p>Her modda 2.000 seviye var. Diğer modları açmak için klasik oyunda aşağıdaki seviyelere ulaş.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Klasik</h3><b>20 dünya</b><p>Üstteki boyayı boş ya da aynı renkteki bir tüpe taşı. Her rengi ayrı bir tüpte topla. Takılırsan ipucu al veya son hamleni geri al.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Boya Kazanı</h3><b>Ana oyunda 50. seviyede açılır</b><p>Yan tüplerden boya aktararak ortadaki büyük tüpü tek renkle doldur.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Renk Tartısı</h3><b>Ana oyunda 100. seviyede açılır</b><p>Bir tüp seç, aynı renkteki hazneye dök. İki haznenin doluluk farkını sınırda tut.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Dönen Palet</h3><b>Ana oyunda 150. seviyede açılır</b><p>Bir tüp seç. Aynı renkteki gözü boya ağzının altına getir ve dök.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Boya Yolları</h3><b>Ana oyunda 200. seviyede açılır</b><p>Bağlantıları çevir, ardından boyayı akıtmak için bir kaynak tüpe dokun.</p></div></div>
+</div></section>
+<section class="help" id="support-tr"><div><h2>Destek</h2>
+<details><summary>Premium dünyaları nerede bulurum?</summary><p>Şehirler, Müzeler ve Ülkeler için ana ekrandaki taçlı dünya simgesine dokun. Bu ek yolculuklar 10.000 seviyeye dahil değil.</p></details>
+<details><summary>Satın aldıklarımı nasıl geri yüklerim?</summary><p>Satın aldığın mağaza hesabıyla giriş yap. Mağazada Satın Alımları Geri Yükle seçeneğini kullan. Reklamsız oyun ve premium dünyalar geri yüklenebilir. Tüketilebilir coin paketleri bu kapsama girmez.</p></details>
+<details><summary>Telefon değiştirince ilerlemem ne olur?</summary><p>iOS’ta aynı iCloud hesabını, Android’de aynı Play Games profilini kullan. Bulut kaydı varsa beş modun ilerlemesi de geri yüklenir. Platformlar arası aktarım yok.</p></details>
+<details><summary>Reklamsız oyun hangi reklamları kaldırır?</summary><p>Seviye arası reklamlar kalkar. Ödül kazanmak için dilersen video izleyebilirsin.</p></details>
+<details><summary>İnternetsiz oynayabilir miyim?</summary><p>Evet. Satın alımlar, reklamlar ve bulut eşitlemesi için internet gerekir.</p></details>
+<details><summary>Seviyeler arasında neler yapabilirim?</summary><p>Atölye’de dünya haritanı takip et, Galeri için tabloları tamamla ve her gün beş görevden ödül topla.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Bize ulaş</h2><p>Cihaz modelini, oyun sürümünü, oyun modunu ve seviye numarasını yaz.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#tr">Gizlilik politikası</a></footer>
+</article>
 
-    <section id="features" class="wrap section">
-      <h2>Explore the Workshop</h2>
-      <div class="grid">
-        <article class="card"><img class="card-icon" src="assets/tubes.png" width="66" height="66" loading="lazy" alt=""><h3>Classic mode</h3><p>Sort your way through 2,000 levels and 20 themed worlds. Watch for hidden paint and other obstacles.</p></article>
-        <article class="card"><img class="card-icon mode-icon" src="assets/cauldron.jpg" width="66" height="66" loading="lazy" alt=""><h3>Paint Cauldron</h3><p>Play 2,000 more levels. Collect one color from the side tubes to fill the large tube in the center.</p></article>
-        <article class="card"><img class="card-icon" src="assets/collection.png" width="66" height="66" loading="lazy" alt=""><h3>Living Paintings</h3><p>Color in a painting as you progress through a world, then display the completed work in your Gallery.</p></article>
-        <article class="card"><img class="card-icon" src="assets/cities.png" width="66" height="66" loading="lazy" alt=""><h3>Premium journeys</h3><p>Visit Cities, Museums, and Countries for distinct rules and artwork. Try the opening levels before buying a route.</p></article>
-        <article class="card"><img class="card-icon" src="assets/daily.png" width="66" height="66" loading="lazy" alt=""><h3>Daily tasks</h3><p>Take on five tasks each day and collect rewards as you play.</p></article>
-        <article class="card"><img class="card-icon" src="assets/atelier.png" width="66" height="66" loading="lazy" alt=""><h3>World map</h3><p>See your progress in the Workshop and open the map for each world.</p></article>
-      </div>
-    </section>
+<article id="es" lang="es" dir="ltr" data-language="Idiomas">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Guía de juego</h1>
+<ul><li><strong>10.000</strong>Niveles</li><li><strong>5</strong>Modos de juego</li><li><strong>20</strong>Idiomas</li></ul>
+<div class="actions"><a class="primary" href="#support-es">Ayuda</a><a href="privacy.html#es">Política de privacidad</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-es">
+<h2>Modos de juego</h2><p>Cada modo tiene 2.000 niveles. Alcanza los niveles indicados en el modo clásico para desbloquear los demás.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Clásico</h3><b>20 mundos</b><p>Mueve la pintura de arriba a un tubo vacío o del mismo color. Separa cada color en su propio tubo. Si te atascas, pide una pista o deshaz el último movimiento.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Caldero de pintura</h3><b>Se desbloquea en el nivel 50 del juego principal</b><p>Llena el tubo central con un solo color de los tubos laterales.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Balanza de colores</h3><b>Se desbloquea en el nivel 100 del juego principal</b><p>Elige un tubo y vierte en el vaso del mismo color. Mantén los niveles equilibrados.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Paleta giratoria</h3><b>Se desbloquea en el nivel 150 del juego principal</b><p>Elige un tubo y coloca el pocillo del mismo color bajo la boquilla.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Rutas de pintura</h3><b>Se desbloquea en el nivel 200 del juego principal</b><p>Gira las válvulas y toca un tubo para dejar fluir la pintura.</p></div></div>
+</div></section>
+<section class="help" id="support-es"><div><h2>Ayuda</h2>
+<details><summary>¿Dónde están los mundos prémium?</summary><p>Toca el globo con corona en la pantalla de inicio para ver Ciudades, Museos y Países. Son rutas adicionales a los 10.000 niveles.</p></details>
+<details><summary>¿Cómo recupero mis compras?</summary><p>Con la cuenta original, elige Restaurar compras en la tienda. Puedes recuperar el juego sin anuncios y los mundos prémium, pero no los paquetes de monedas consumibles.</p></details>
+<details><summary>¿Puedo cambiar de dispositivo?</summary><p>Usa la misma cuenta de iCloud en iOS o el mismo perfil de Play Juegos en Android. La copia en la nube incluye los cinco modos si está disponible. No hay transferencia entre plataformas.</p></details>
+<details><summary>¿Qué elimina jugar sin anuncios?</summary><p>Quita los anuncios entre niveles. Los vídeos con recompensa siguen siendo opcionales.</p></details>
+<details><summary>¿Puedo jugar sin conexión?</summary><p>Sí. Las compras, los anuncios y la sincronización requieren internet.</p></details>
+<details><summary>¿Qué puedo hacer entre niveles?</summary><p>Consulta el mapa en el taller, completa cuadros para la galería y consigue recompensas en cinco tareas diarias.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Contactar con soporte</h2><p>Indica el modelo del dispositivo, la versión, el modo y el nivel.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#es">Política de privacidad</a></footer>
+</article>
 
-    <section class="wrap section" aria-labelledby="languages-title">
-      <h2 id="languages-title">Available in seven languages</h2>
-      <ul class="language-list">
-        <li lang="en">English</li><li lang="tr">Türkçe</li><li lang="de">Deutsch</li><li lang="fr">Français</li>
-        <li lang="es">Español</li><li lang="pt-BR">Português (Brasil)</li><li lang="ja">日本語</li>
-      </ul>
-    </section>
+<article id="ja" lang="ja" dir="ltr" data-language="対応言語">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>遊び方</h1>
+<ul><li><strong>10,000</strong>レベル</li><li><strong>5</strong>ゲームモード</li><li><strong>20</strong>対応言語</li></ul>
+<div class="actions"><a class="primary" href="#support-ja">サポート</a><a href="privacy.html#ja">プライバシーポリシー</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-ja">
+<h2>ゲームモード</h2><p>各モードに2,000レベルあります。クラシックで次のレベルに到達すると他のモードが解放されます。</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>クラシック</h3><b>20のワールド</b><p>一番上の絵の具を空のチューブか同じ色の上に移しましょう。 チューブごとに色をそろえましょう。困ったらヒントを使うか、直前の手を戻せます。</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>絵の具の大釜</h3><b>メインゲームのレベル50で解放</b><p>左右のチューブから同じ色を集めて中央の大きなチューブを満たします。</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>色のてんびん</h3><b>メインゲームのレベル100で解放</b><p>チューブを選び、同じ色のカップに注ぎます。左右の量の差を小さく保ちましょう。</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>回転パレット</h3><b>メインゲームのレベル150で解放</b><p>チューブを選び、同じ色のくぼみを注ぎ口の下に合わせましょう。</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>絵の具の通り道</h3><b>メインゲームのレベル200で解放</b><p>バルブを回し、チューブをタップして絵の具を流しましょう。</p></div></div>
+</div></section>
+<section class="help" id="support-ja"><div><h2>サポート</h2>
+<details><summary>プレミアムワールドはどこ？</summary><p>ホームの王冠付き地球アイコンから都市、美術館、国を開けます。これらは10,000レベルとは別の追加コンテンツです。</p></details>
+<details><summary>購入を復元するには？</summary><p>購入時のアカウントでショップの「購入を復元」を選びます。広告非表示とプレミアムワールドが対象で、消費型のコインパックは対象外です。</p></details>
+<details><summary>機種変更はできますか？</summary><p>iOSでは同じiCloudアカウント、Androidでは同じPlay ゲームのプロフィールを使います。クラウド保存があれば全5モードの進行状況を復元できます。異なるOS間の移行はできません。</p></details>
+<details><summary>広告非表示の対象は？</summary><p>レベル間の広告が消えます。報酬動画は引き続き任意で視聴できます。</p></details>
+<details><summary>オフラインで遊べますか？</summary><p>はい。購入、広告、クラウド同期には通信が必要です。</p></details>
+<details><summary>レベルの合間にできることは？</summary><p>アトリエでマップを確認し、ギャラリーの絵を完成させ、毎日5つのミッションで報酬を集めましょう。</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>お問い合わせ</h2><p>端末名、ゲームのバージョン、モード、レベルをお知らせください。</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#ja">プライバシーポリシー</a></footer>
+</article>
 
-    <section id="support" class="wrap section">
-      <h2>Help &amp; support</h2>
-      <div class="faq">
-        <details>
-          <summary>How do I restore a purchase?</summary>
-          <p>Open the in-game Shop and select <strong>Restore Purchases</strong> while signed in to the store account you used to buy it. This can restore eligible purchases such as ad-free play and premium routes. Coin packs are consumable and are handled separately from purchase restoration.</p>
-        </details>
-        <details>
-          <summary>Can I move my progress to another device?</summary>
-          <p>On supported versions, use the same iCloud account on iOS or Google Play Games profile on Android. Cloud saves restore on the same platform when they are available. Your progress also saves on your device.</p>
-        </details>
-        <details>
-          <summary>What does ad-free play remove?</summary>
-          <p>It removes ads between levels. Optional reward videos remain available when you choose to watch them.</p>
-        </details>
-        <details>
-          <summary>Can I play without a connection?</summary>
-          <p>You can play puzzles offline. Purchases, ads and cloud sync need an internet connection.</p>
-        </details>
-      </div>
-      <div class="support-box">
-        <h2>Contact support</h2>
-        <p>Include your device model, game version and the level number if it helps describe the issue.</p>
-        <div class="actions">
-          <a class="button primary" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">Email support</a>
-          <a class="button" href="privacy.html">Privacy policy</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap footer-row">
-      <span>© 2026 Paintlet · Can Can Studio</span>
-      <div class="footer-links"><a href="#support">Support</a><a href="privacy.html">Privacy policy</a></div>
-    </div>
-  </footer>
+<article id="de" lang="de" dir="ltr" data-language="Sprachen">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Spielanleitung</h1>
+<ul><li><strong>10.000</strong>Level</li><li><strong>5</strong>Spielmodi</li><li><strong>20</strong>Sprachen</li></ul>
+<div class="actions"><a class="primary" href="#support-de">Hilfe</a><a href="privacy.html#de">Datenschutzerklärung</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-de">
+<h2>Spielmodi</h2><p>Jeder Modus hat 2.000 Level. Erreiche im klassischen Spiel die angegebenen Level, um weitere Modi freizuschalten.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Klassisch</h3><b>20 Welten</b><p>Gieße die oberste Farbe in eine leere Röhre oder auf dieselbe Farbe. Sortiere jede Farbe in ein eigenes Röhrchen. Nutze einen Tipp oder mache den letzten Zug rückgängig.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Farbkessel</h3><b>Ab Level 50 im Hauptspiel verfügbar</b><p>Fülle das große mittlere Röhrchen mit einer Farbe aus den seitlichen Röhrchen.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Farbwaage</h3><b>Ab Level 100 im Hauptspiel verfügbar</b><p>Wähle ein Rohr und gieße in den passenden Becher. Halte die Füllstände nahe beieinander.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Drehpalette</h3><b>Ab Level 150 im Hauptspiel verfügbar</b><p>Wähle ein Rohr und drehe die passende Mulde unter die Düse.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Farbwege</h3><b>Ab Level 200 im Hauptspiel verfügbar</b><p>Drehe die Ventile und tippe auf ein Rohr, um Farbe fließen zu lassen.</p></div></div>
+</div></section>
+<section class="help" id="support-de"><div><h2>Hilfe</h2>
+<details><summary>Wo finde ich die Premiumwelten?</summary><p>Tippe auf dem Startbildschirm auf den Globus mit Krone für Städte, Museen und Länder. Diese Reisen kommen zu den 10.000 Leveln hinzu.</p></details>
+<details><summary>Wie stelle ich Käufe wieder her?</summary><p>Wähle im Shop mit dem ursprünglichen Store-Konto Käufe wiederherstellen. Das gilt für Werbefreiheit und Premiumwelten, nicht für verbrauchbare Münzpakete.</p></details>
+<details><summary>Kann ich das Gerät wechseln?</summary><p>Nutze dasselbe iCloud-Konto unter iOS oder Play Spiele-Profil unter Android. Vorhandene Cloud-Spielstände umfassen alle fünf Modi. Ein Plattformwechsel wird nicht unterstützt.</p></details>
+<details><summary>Was entfällt beim werbefreien Spielen?</summary><p>Werbung zwischen Leveln entfällt. Belohnungsvideos bleiben freiwillig.</p></details>
+<details><summary>Kann ich offline spielen?</summary><p>Ja. Käufe, Werbung und Cloud-Synchronisierung erfordern Internet.</p></details>
+<details><summary>Was kann ich zwischen den Leveln tun?</summary><p>Sieh dir die Karte im Atelier an, vollende Bilder für die Galerie und sammle Belohnungen aus fünf täglichen Aufgaben.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Support kontaktieren</h2><p>Nenne Gerätemodell, Spielversion, Modus und Level.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#de">Datenschutzerklärung</a></footer>
+</article>
+
+<article id="fr" lang="fr" dir="ltr" data-language="Langues">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Guide de jeu</h1>
+<ul><li><strong>10 000</strong>Niveaux</li><li><strong>5</strong>Modes de jeu</li><li><strong>20</strong>Langues</li></ul>
+<div class="actions"><a class="primary" href="#support-fr">Aide</a><a href="privacy.html#fr">Politique de confidentialité</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-fr">
+<h2>Modes de jeu</h2><p>Chaque mode compte 2 000 niveaux. Atteins les niveaux indiqués en mode classique pour débloquer les autres modes.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Classique</h3><b>20 mondes</b><p>Verse la peinture du dessus dans un tube vide ou sur la même couleur. Trie chaque couleur dans un tube. En cas de blocage, demande un indice ou annule ton dernier coup.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Chaudron de peinture</h3><b>Se débloque au niveau 50 du jeu principal</b><p>Remplis le grand tube central avec une seule couleur des tubes latéraux.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Balance des couleurs</h3><b>Se débloque au niveau 100 du jeu principal</b><p>Choisis un tube et verse dans le pot de même couleur. Garde des niveaux proches.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Palette tournante</h3><b>Se débloque au niveau 150 du jeu principal</b><p>Choisis un tube et place le godet de même couleur sous le bec.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Chemins de peinture</h3><b>Se débloque au niveau 200 du jeu principal</b><p>Tourne les vannes, puis touche un tube pour libérer la peinture.</p></div></div>
+</div></section>
+<section class="help" id="support-fr"><div><h2>Aide</h2>
+<details><summary>Où trouver les mondes premium ?</summary><p>Touche le globe couronné de l’accueil pour accéder aux villes, musées et pays. Ces parcours s’ajoutent aux 10 000 niveaux.</p></details>
+<details><summary>Comment restaurer mes achats ?</summary><p>Avec le compte d’origine, choisis Restaurer les achats dans la boutique. Le jeu sans publicité et les mondes premium sont concernés, pas les lots de pièces consommables.</p></details>
+<details><summary>Puis-je changer d’appareil ?</summary><p>Utilise le même compte iCloud sur iOS ou profil Play Jeux sur Android. Les sauvegardes cloud disponibles couvrent les cinq modes. Aucun transfert entre plateformes.</p></details>
+<details><summary>Que supprime le jeu sans publicité ?</summary><p>Les publicités entre les niveaux. Les vidéos avec récompense restent facultatives.</p></details>
+<details><summary>Puis-je jouer hors ligne ?</summary><p>Oui. Les achats, les publicités et la synchronisation nécessitent Internet.</p></details>
+<details><summary>Que faire entre les niveaux ?</summary><p>Consulte la carte dans l’atelier, termine des tableaux pour la galerie et gagne des récompenses avec cinq missions par jour.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Contacter l’assistance</h2><p>Précise le modèle de l’appareil, la version du jeu, le mode et le niveau.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#fr">Politique de confidentialité</a></footer>
+</article>
+
+<article id="pt" lang="pt" dir="ltr" data-language="Idiomas">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Guia de jogo</h1>
+<ul><li><strong>10 000</strong>Níveis</li><li><strong>5</strong>Modos de jogo</li><li><strong>20</strong>Idiomas</li></ul>
+<div class="actions"><a class="primary" href="#support-pt">Ajuda</a><a href="privacy.html#pt">Política de privacidade</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-pt">
+<h2>Modos de jogo</h2><p>Cada modo inclui 2 000 níveis. Atinge os níveis indicados no modo clássico para desbloquear os restantes.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Clássico</h3><b>20 mundos</b><p>Move a tinta de cima para um tubo vazio ou para cima da mesma cor. Separa as cores por tubos. Se precisares, pede uma pista ou anula a última jogada.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Caldeirão de tinta</h3><b>Desbloqueia no nível 50 do jogo principal</b><p>Enche o tubo central com uma única cor dos tubos laterais.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Balança de cores</h3><b>Desbloqueia no nível 100 do jogo principal</b><p>Escolhe um tubo e despeja no copo da mesma cor. Mantém os níveis próximos.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Paleta giratória</h3><b>Desbloqueia no nível 150 do jogo principal</b><p>Escolhe um tubo e roda o espaço da mesma cor para baixo do bico.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Caminhos de tinta</h3><b>Desbloqueia no nível 200 do jogo principal</b><p>Roda as válvulas e toca num tubo para libertar a tinta.</p></div></div>
+</div></section>
+<section class="help" id="support-pt"><div><h2>Ajuda</h2>
+<details><summary>Onde estão os mundos premium?</summary><p>Toca no globo com coroa no ecrã inicial para explorar Cidades, Museus e Países. Estes percursos acrescem aos 10 000 níveis.</p></details>
+<details><summary>Como recupero compras?</summary><p>Na loja, escolhe Restaurar compras com a conta original. Podes recuperar o jogo sem anúncios e os mundos premium, mas não os pacotes de moedas consumíveis.</p></details>
+<details><summary>Posso mudar de dispositivo?</summary><p>Usa a mesma conta iCloud no iOS ou o mesmo perfil do Play Jogos no Android. As cópias na nuvem disponíveis incluem os cinco modos. Não há transferência entre plataformas.</p></details>
+<details><summary>Que anúncios são removidos?</summary><p>Os anúncios entre níveis. Os vídeos com recompensas continuam opcionais.</p></details>
+<details><summary>Posso jogar sem ligação?</summary><p>Sim. Compras, anúncios e sincronização requerem internet.</p></details>
+<details><summary>O que posso fazer entre níveis?</summary><p>Consulta o mapa no ateliê, termina quadros para a galeria e recebe recompensas por cinco tarefas diárias.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Contactar o apoio</h2><p>Indica o modelo do dispositivo, a versão do jogo, o modo e o nível.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#pt">Política de privacidade</a></footer>
+</article>
+
+<article id="pt-BR" lang="pt-BR" dir="ltr" data-language="Idiomas">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Guia do jogo</h1>
+<ul><li><strong>10.000</strong>Fases</li><li><strong>5</strong>Modos de jogo</li><li><strong>20</strong>Idiomas</li></ul>
+<div class="actions"><a class="primary" href="#support-pt-BR">Suporte</a><a href="privacy.html#pt-BR">Política de privacidade</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-pt-BR">
+<h2>Modos de jogo</h2><p>Cada modo tem 2.000 fases. Chegue às fases indicadas no modo clássico para liberar os outros modos.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Clássico</h3><b>20 mundos</b><p>Mova a tinta de cima para um tubo vazio ou sobre a mesma cor. Separe cada cor em um tubo. Se precisar, peça uma dica ou desfaça a última jogada.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Caldeirão de tinta</h3><b>Desbloqueie no nível 50 do jogo principal</b><p>Encha o tubo central com uma única cor dos tubos laterais.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Balança de cores</h3><b>Desbloqueie no nível 100 do jogo principal</b><p>Escolha um tubo e despeje no copo da mesma cor. Mantenha os níveis próximos.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Paleta giratória</h3><b>Desbloqueie no nível 150 do jogo principal</b><p>Escolha um tubo e gire o espaço da mesma cor para baixo do bico.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Caminhos de tinta</h3><b>Desbloqueie no nível 200 do jogo principal</b><p>Gire as válvulas e toque em um tubo para liberar a tinta.</p></div></div>
+</div></section>
+<section class="help" id="support-pt-BR"><div><h2>Suporte</h2>
+<details><summary>Onde ficam os mundos premium?</summary><p>Toque no globo com coroa na tela inicial para acessar Cidades, Museus e Países. Esses caminhos são extras e não entram nas 10.000 fases.</p></details>
+<details><summary>Como restaurar compras?</summary><p>Na loja, toque em Restaurar compras com a conta original. Você pode recuperar o jogo sem anúncios e os mundos premium, mas não os pacotes de moedas consumíveis.</p></details>
+<details><summary>Posso trocar de aparelho?</summary><p>Use a mesma conta do iCloud no iOS ou o mesmo perfil do Play Games no Android. Os dados na nuvem, quando disponíveis, incluem os cinco modos. Não há transferência entre plataformas.</p></details>
+<details><summary>Quais anúncios são removidos?</summary><p>Os anúncios entre fases. Os vídeos com recompensa continuam opcionais.</p></details>
+<details><summary>Posso jogar sem internet?</summary><p>Sim. Compras, anúncios e sincronização precisam de internet.</p></details>
+<details><summary>O que fazer entre as fases?</summary><p>Confira o mapa no ateliê, complete quadros para a galeria e ganhe recompensas em cinco tarefas diárias.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Fale com o suporte</h2><p>Informe o modelo do aparelho, a versão do jogo, o modo e a fase.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#pt-BR">Política de privacidade</a></footer>
+</article>
+
+<article id="ko" lang="ko" dir="ltr" data-language="언어">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>게임 가이드</h1>
+<ul><li><strong>10,000</strong>레벨</li><li><strong>5</strong>게임 모드</li><li><strong>20</strong>언어</li></ul>
+<div class="actions"><a class="primary" href="#support-ko">지원</a><a href="privacy.html#ko">개인정보 처리방침</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-ko">
+<h2>게임 모드</h2><p>모드마다 2,000레벨이 있습니다. 클래식에서 아래 레벨에 도달하면 다른 모드가 열립니다.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>클래식</h3><b>월드 20개</b><p>맨 위 물감을 빈 튜브나 같은 색 위로 옮기세요. 색마다 한 시험관에 모으세요. 막히면 힌트를 보거나 마지막 수를 되돌리세요.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>물감 가마솥</h3><b>메인 게임 레벨 50에서 잠금 해제</b><p>양옆 시험관에서 한 가지 색만 모아 가운데 큰 시험관을 채우세요.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>색상 저울</h3><b>메인 게임 레벨 100에서 잠금 해제</b><p>튜브를 고른 뒤 같은 색 컵을 누르세요. 두 컵의 높이를 비슷하게 유지하세요.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>회전 팔레트</h3><b>메인 게임 레벨 150에서 잠금 해제</b><p>튜브를 고르고 같은 색 홈을 노즐 아래로 돌리세요.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>물감 길</h3><b>메인 게임 레벨 200에서 잠금 해제</b><p>밸브를 돌린 다음 튜브를 눌러 물감을 보내세요.</p></div></div>
+</div></section>
+<section class="help" id="support-ko"><div><h2>지원</h2>
+<details><summary>프리미엄 월드는 어디에 있나요?</summary><p>홈에서 왕관이 달린 지구본을 누르면 도시, 박물관, 국가를 볼 수 있습니다. 이 코스는 10,000레벨과 별도입니다.</p></details>
+<details><summary>구매를 복원하려면?</summary><p>기존 계정으로 상점에서 구매 복원을 선택하세요. 광고 제거와 프리미엄 월드는 복원되지만 소모성 코인 팩은 제외됩니다.</p></details>
+<details><summary>기기를 바꿔도 되나요?</summary><p>iOS는 같은 iCloud 계정, Android는 같은 Play 게임즈 프로필을 사용하세요. 클라우드 저장본은 다섯 모드를 포함합니다. 플랫폼 간 이전은 지원하지 않습니다.</p></details>
+<details><summary>어떤 광고가 사라지나요?</summary><p>레벨 사이 광고가 사라집니다. 보상 영상은 선택해서 볼 수 있습니다.</p></details>
+<details><summary>오프라인으로 할 수 있나요?</summary><p>네. 구매, 광고, 클라우드 동기화에는 인터넷이 필요합니다.</p></details>
+<details><summary>레벨 사이에 무엇을 할 수 있나요?</summary><p>공방에서 지도를 보고 갤러리의 그림을 완성하며 매일 다섯 가지 미션으로 보상을 받으세요.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>문의하기</h2><p>기기 모델, 게임 버전, 모드와 레벨을 알려 주세요.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#ko">개인정보 처리방침</a></footer>
+</article>
+
+<article id="it" lang="it" dir="ltr" data-language="Lingue">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Guida al gioco</h1>
+<ul><li><strong>10.000</strong>Livelli</li><li><strong>5</strong>Modalità di gioco</li><li><strong>20</strong>Lingue</li></ul>
+<div class="actions"><a class="primary" href="#support-it">Assistenza</a><a href="privacy.html#it">Informativa sulla privacy</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-it">
+<h2>Modalità di gioco</h2><p>Ogni modalità ha 2.000 livelli. Raggiungi i livelli indicati nella modalità classica per sbloccare le altre.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Classica</h3><b>20 mondi</b><p>Sposta la vernice in cima in una provetta vuota o sullo stesso colore. Separa i colori nelle provette. Se ti blocchi, chiedi un suggerimento o annulla l’ultima mossa.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Calderone di colori</h3><b>Si sblocca al livello 50 del gioco principale</b><p>Riempi la provetta centrale con un solo colore dalle provette laterali.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Bilancia dei colori</h3><b>Si sblocca al livello 100 del gioco principale</b><p>Scegli una provetta e tocca la coppa dello stesso colore. Tieni vicini i due livelli.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Tavolozza rotante</h3><b>Si sblocca al livello 150 del gioco principale</b><p>Scegli una provetta e porta l&#x27;incavo dello stesso colore sotto l&#x27;ugello.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Percorsi di colore</h3><b>Si sblocca al livello 200 del gioco principale</b><p>Gira le valvole, poi tocca una provetta per inviare la vernice.</p></div></div>
+</div></section>
+<section class="help" id="support-it"><div><h2>Assistenza</h2>
+<details><summary>Dove trovo i mondi premium?</summary><p>Tocca il globo con la corona nella schermata iniziale per Città, Musei e Paesi. Questi percorsi si aggiungono ai 10.000 livelli.</p></details>
+<details><summary>Come ripristino gli acquisti?</summary><p>Con l’account originale scegli Ripristina acquisti nel negozio. Puoi recuperare il gioco senza pubblicità e i mondi premium, ma non i pacchetti di monete consumabili.</p></details>
+<details><summary>Posso cambiare dispositivo?</summary><p>Usa lo stesso account iCloud su iOS o profilo Play Giochi su Android. I salvataggi cloud disponibili includono tutte e cinque le modalità. Nessun trasferimento tra piattaforme.</p></details>
+<details><summary>Quali annunci vengono rimossi?</summary><p>Quelli tra i livelli. I video con premio restano facoltativi.</p></details>
+<details><summary>Posso giocare offline?</summary><p>Sì. Acquisti, annunci e sincronizzazione richiedono internet.</p></details>
+<details><summary>Cosa posso fare tra i livelli?</summary><p>Consulta la mappa nell’atelier, completa i quadri per la galleria e ottieni premi con cinque missioni al giorno.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Contatta l’assistenza</h2><p>Indica modello del dispositivo, versione, modalità e livello.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#it">Informativa sulla privacy</a></footer>
+</article>
+
+<article id="ru" lang="ru" dir="ltr" data-language="Языков">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Как играть</h1>
+<ul><li><strong>10 000</strong>Уровней</li><li><strong>5</strong>Режимов</li><li><strong>20</strong>Языков</li></ul>
+<div class="actions"><a class="primary" href="#support-ru">Поддержка</a><a href="privacy.html#ru">Политика конфиденциальности</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-ru">
+<h2>Режимы игры</h2><p>В каждом режиме 2 000 уровней. Пройдите классический режим до указанных уровней, чтобы открыть остальные режимы.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Классика</h3><b>20 миров</b><p>Переливайте верхнюю краску в пустую пробирку или на такой же цвет. Соберите каждый цвет в отдельной пробирке. Если застряли, возьмите подсказку или отмените ход.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Котёл красок</h3><b>Откроется на уровне 50 в основной игре</b><p>Наполните центральную пробирку краской одного цвета из боковых пробирок.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Весы красок</h3><b>Откроется на уровне 100 в основной игре</b><p>Выберите пробирку и нажмите на чашу того же цвета. Держите уровни в чашах близкими.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Вращение палитры</h3><b>Откроется на уровне 150 в основной игре</b><p>Выберите пробирку и поверните лунку того же цвета под носик.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Пути красок</h3><b>Откроется на уровне 200 в основной игре</b><p>Поверните вентили, затем нажмите на пробирку, чтобы пустить краску.</p></div></div>
+</div></section>
+<section class="help" id="support-ru"><div><h2>Поддержка</h2>
+<details><summary>Где найти премиум-миры?</summary><p>Нажмите на глобус с короной на главном экране, чтобы открыть города, музеи и страны. Эти маршруты не входят в 10 000 уровней.</p></details>
+<details><summary>Как восстановить покупки?</summary><p>Войдите в исходную учётную запись и выберите восстановление покупок в магазине. Можно вернуть отключение рекламы и премиум-миры. Наборы монет не восстанавливаются.</p></details>
+<details><summary>Как сменить устройство?</summary><p>Используйте ту же учётную запись iCloud на iOS или профиль Play Игр на Android. Облачные сохранения охватывают все пять режимов. Переноса между платформами нет.</p></details>
+<details><summary>Какая реклама исчезнет?</summary><p>Реклама между уровнями. Видео за награду останутся доступными по желанию.</p></details>
+<details><summary>Можно играть без сети?</summary><p>Да. Для покупок, рекламы и синхронизации нужен интернет.</p></details>
+<details><summary>Чем заняться между уровнями?</summary><p>Откройте карту в мастерской, закончите картины для галереи и получите награды за пять ежедневных заданий.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Написать в поддержку</h2><p>Укажите модель устройства, версию игры, режим и уровень.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#ru">Политика конфиденциальности</a></footer>
+</article>
+
+<article id="zh-Hans" lang="zh-Hans" dir="ltr" data-language="语言">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>游戏指南</h1>
+<ul><li><strong>10,000</strong>关卡</li><li><strong>5</strong>游戏模式</li><li><strong>20</strong>语言</li></ul>
+<div class="actions"><a class="primary" href="#support-zh-Hans">支持</a><a href="privacy.html#zh-Hans">隐私政策</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-zh-Hans">
+<h2>游戏模式</h2><p>每种模式有 2,000 关。在经典模式达到下列关卡即可解锁其他模式。</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>经典模式</h3><b>20 个世界</b><p>把最上层颜料移到空试管或相同颜色上。 把每种颜色分别装入一个试管。遇到困难时，可以使用提示或撤销上一步。</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>颜料大锅</h3><b>主游戏达到第50关时解锁</b><p>从两侧试管倒出同一种颜色，装满中间的大试管。</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>色彩天平</h3><b>主游戏达到第100关时解锁</b><p>选择试管，再点击颜色相同的杯子。让两边的液面保持接近。</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>旋转调色盘</h3><b>主游戏达到第150关时解锁</b><p>选择试管，把颜色相同的凹槽转到喷嘴下方。</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>颜料管道</h3><b>主游戏达到第200关时解锁</b><p>转动阀门，然后点击试管送出颜料。</p></div></div>
+</div></section>
+<section class="help" id="support-zh-Hans"><div><h2>支持</h2>
+<details><summary>在哪里找到付费世界？</summary><p>点击主页上带皇冠的地球图标，即可查看城市、博物馆和国家。这些额外路线不计入 10,000 关。</p></details>
+<details><summary>如何恢复购买？</summary><p>使用原购买账号，在商店选择恢复购买。可恢复去广告和付费世界，消耗型金币包除外。</p></details>
+<details><summary>可以更换设备吗？</summary><p>iOS 使用同一 iCloud 账号，Android 使用同一 Play 游戏个人资料。可用的云存档涵盖全部五种模式，不支持跨平台转移。</p></details>
+<details><summary>去广告会移除哪些广告？</summary><p>移除关卡之间的广告。仍可自愿观看奖励视频。</p></details>
+<details><summary>可以离线玩吗？</summary><p>可以。购买、广告和云同步需要网络。</p></details>
+<details><summary>关卡之间可以做什么？</summary><p>在工作室查看地图，为画廊完成画作，通过每天五项任务领取奖励。</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>联系支持团队</h2><p>请提供设备型号、游戏版本、模式和关卡。</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#zh-Hans">隐私政策</a></footer>
+</article>
+
+<article id="zh-Hant" lang="zh-Hant" dir="ltr" data-language="語言">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>遊戲指南</h1>
+<ul><li><strong>10,000</strong>關卡</li><li><strong>5</strong>遊戲模式</li><li><strong>20</strong>語言</li></ul>
+<div class="actions"><a class="primary" href="#support-zh-Hant">支援</a><a href="privacy.html#zh-Hant">隱私權政策</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-zh-Hant">
+<h2>遊戲模式</h2><p>每種模式有 2,000 關。在經典模式達到下列關卡即可解鎖其他模式。</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>經典模式</h3><b>20 個世界</b><p>把最上層顏料移到空試管或相同顏色上。 把每種顏色分別裝進一支試管。遇到困難時，可使用提示或復原上一步。</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>顏料大鍋</h3><b>主遊戲達到第50關時解鎖</b><p>從兩側試管倒出同一種顏色，裝滿中間的大試管。</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>色彩天平</h3><b>主遊戲達到第100關時解鎖</b><p>選擇試管，再點選顏色相同的杯子。讓兩邊的液面保持接近。</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>旋轉調色盤</h3><b>主遊戲達到第150關時解鎖</b><p>選擇試管，把顏色相同的凹槽轉到噴嘴下方。</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>顏料管道</h3><b>主遊戲達到第200關時解鎖</b><p>轉動閥門，然後點選試管送出顏料。</p></div></div>
+</div></section>
+<section class="help" id="support-zh-Hant"><div><h2>支援</h2>
+<details><summary>付費世界在哪裡？</summary><p>點選首頁上有皇冠的地球圖示，即可查看城市、博物館和國家。這些額外路線不計入 10,000 關。</p></details>
+<details><summary>如何回復購買項目？</summary><p>使用原購買帳號，在商店選擇回復購買。可回復移除廣告和付費世界，消耗型金幣包除外。</p></details>
+<details><summary>可以更換裝置嗎？</summary><p>iOS 使用相同的 iCloud 帳號，Android 使用相同的 Play 遊戲個人資料。可用的雲端存檔涵蓋全部五種模式，不支援跨平台轉移。</p></details>
+<details><summary>移除哪些廣告？</summary><p>移除關卡之間的廣告。仍可自行選擇觀看獎勵影片。</p></details>
+<details><summary>可以離線玩嗎？</summary><p>可以。購買、廣告和雲端同步需要網路。</p></details>
+<details><summary>關卡之間可以做什麼？</summary><p>在工作室查看地圖，為藝廊完成畫作，透過每天五項任務領取獎勵。</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>聯絡支援團隊</h2><p>請提供裝置型號、遊戲版本、模式和關卡。</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#zh-Hant">隱私權政策</a></footer>
+</article>
+
+<article id="ar" lang="ar" dir="rtl" data-language="اللغات">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>دليل اللعب</h1>
+<ul><li><strong>10,000</strong>المستويات</li><li><strong>5</strong>أنماط اللعب</li><li><strong>20</strong>اللغات</li></ul>
+<div class="actions"><a class="primary" href="#support-ar">الدعم</a><a href="privacy.html#ar">سياسة الخصوصية</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-ar">
+<h2>أنماط اللعب</h2><p>في كل نمط 2,000 مستوى. بلغ المستويات الموضحة في النمط الكلاسيكي لفتح الأنماط الأخرى.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>الكلاسيكي</h3><b>20 عالمًا</b><p>انقل الطلاء العلوي إلى أنبوب فارغ أو فوق لون مطابق. اجمع كل لون في أنبوب منفصل. إذا تعثرت فاطلب تلميحًا أو تراجع عن آخر حركة.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>مرجل الألوان</h3><b>يُفتح عند بلوغ المستوى 50 في اللعبة الرئيسية</b><p>املأ الأنبوب الأوسط الكبير بلون واحد من الأنابيب الجانبية.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>ميزان الألوان</h3><b>يُفتح عند بلوغ المستوى 100 في اللعبة الرئيسية</b><p>اختر أنبوبًا واضغط على الكوب المطابق له. أبقِ المستويين متقاربين.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>لوحة دوارة</h3><b>يُفتح عند بلوغ المستوى 150 في اللعبة الرئيسية</b><p>اختر أنبوبًا وأدر التجويف المطابق له تحت الفوهة.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>مسارات الطلاء</h3><b>يُفتح عند بلوغ المستوى 200 في اللعبة الرئيسية</b><p>أدر الصمامات، ثم اضغط على أنبوب المصدر لإرسال طلائه.</p></div></div>
+</div></section>
+<section class="help" id="support-ar"><div><h2>الدعم</h2>
+<details><summary>أين أجد العوالم المميزة؟</summary><p>اضغط على الكرة الأرضية ذات التاج في الشاشة الرئيسية لزيارة المدن والمتاحف والدول. هذه المسارات إضافية ولا تدخل ضمن المستويات الـ 10,000.</p></details>
+<details><summary>كيف أستعيد مشترياتي؟</summary><p>اختر استعادة المشتريات في المتجر بالحساب الأصلي. يمكنك استعادة إزالة الإعلانات والعوالم المميزة باستثناء حزم العملات القابلة للاستهلاك.</p></details>
+<details><summary>هل يمكنني تغيير الجهاز؟</summary><p>استخدم حساب iCloud نفسه على iOS أو ملف ألعاب Play نفسه على Android. تشمل النسخة السحابية المتاحة الأنماط الخمسة. لا يمكن النقل بين المنصتين.</p></details>
+<details><summary>ما الإعلانات التي تُزال؟</summary><p>تُزال الإعلانات بين المستويات وتبقى مقاطع المكافآت اختيارية.</p></details>
+<details><summary>هل يمكن اللعب دون إنترنت؟</summary><p>نعم. تتطلب المشتريات والإعلانات والمزامنة اتصالًا بالإنترنت.</p></details>
+<details><summary>ماذا أفعل بين المستويات؟</summary><p>تابع الخريطة في المرسم وأكمل لوحات المعرض واجمع مكافآت خمس مهام يومية.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>تواصل مع الدعم</h2><p>اذكر طراز الجهاز وإصدار اللعبة والنمط ورقم المستوى.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#ar">سياسة الخصوصية</a></footer>
+</article>
+
+<article id="nl" lang="nl" dir="ltr" data-language="Talen">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Spelgids</h1>
+<ul><li><strong>10.000</strong>Levels</li><li><strong>5</strong>Spelmodi</li><li><strong>20</strong>Talen</li></ul>
+<div class="actions"><a class="primary" href="#support-nl">Hulp</a><a href="privacy.html#nl">Privacybeleid</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-nl">
+<h2>Spelmodi</h2><p>Elke spelmodus heeft 2.000 levels. Bereik in Klassiek de aangegeven levels om de andere spelmodi vrij te spelen.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Klassiek</h3><b>20 werelden</b><p>Giet de bovenste verf in een leeg buisje of op dezelfde kleur. Sorteer elke kleur in een eigen buis. Vraag een hint of maak je laatste zet ongedaan als je vastloopt.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Verfketel</h3><b>Speel vrij bij level 50 in het hoofdspel</b><p>Vul de grote middelste buis met één kleur uit de zijbuizen.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Kleurenbalans</h3><b>Speel vrij bij level 100 in het hoofdspel</b><p>Kies een buisje en tik op de beker met dezelfde kleur. Houd beide bekers ongeveer even vol.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Draaiend palet</h3><b>Speel vrij bij level 150 in het hoofdspel</b><p>Kies een buisje en draai het vakje met dezelfde kleur onder de spuitmond.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Verfpaden</h3><b>Speel vrij bij level 200 in het hoofdspel</b><p>Draai aan de kleppen en tik dan op een buisje om de verf te sturen.</p></div></div>
+</div></section>
+<section class="help" id="support-nl"><div><h2>Hulp</h2>
+<details><summary>Waar vind ik de premiumwerelden?</summary><p>Tik op de wereldbol met kroon op het beginscherm voor Steden, Musea en Landen. Deze routes komen boven op de 10.000 levels.</p></details>
+<details><summary>Hoe herstel ik aankopen?</summary><p>Kies Aankopen herstellen in de winkel met je oorspronkelijke account. Dit geldt voor reclamevrij spelen en premiumwerelden, niet voor verbruikbare muntpakketten.</p></details>
+<details><summary>Kan ik van apparaat wisselen?</summary><p>Gebruik hetzelfde iCloud-account op iOS of Play Games-profiel op Android. Beschikbare cloudopslag omvat alle vijf spelmodi. Overdracht tussen platforms is niet mogelijk.</p></details>
+<details><summary>Welke reclame verdwijnt?</summary><p>Reclame tussen levels verdwijnt. Video’s voor beloningen blijven optioneel.</p></details>
+<details><summary>Kan ik offline spelen?</summary><p>Ja. Voor aankopen, advertenties en synchronisatie is internet nodig.</p></details>
+<details><summary>Wat kan ik tussen levels doen?</summary><p>Bekijk de kaart in het atelier, voltooi schilderijen voor de galerij en verdien beloningen met vijf dagelijkse opdrachten.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Neem contact op</h2><p>Vermeld je apparaatmodel, spelversie, spelmodus en level.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#nl">Privacybeleid</a></footer>
+</article>
+
+<article id="pl" lang="pl" dir="ltr" data-language="Języki">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Jak grać</h1>
+<ul><li><strong>10 000</strong>Poziomy</li><li><strong>5</strong>Trybów</li><li><strong>20</strong>Języki</li></ul>
+<div class="actions"><a class="primary" href="#support-pl">Pomoc</a><a href="privacy.html#pl">Polityka prywatności</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-pl">
+<h2>Tryby gry</h2><p>Każdy tryb ma 2 000 poziomów. Osiągnij wskazane poziomy w trybie klasycznym, aby odblokować pozostałe tryby.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Klasyczny</h3><b>20 światów</b><p>Przelej górną farbę do pustej probówki lub na ten sam kolor. Zbierz każdy kolor w osobnej probówce. Jeśli utkniesz, użyj podpowiedzi lub cofnij ruch.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Kocioł farb</h3><b>Odblokujesz na poziomie 50 w głównej grze</b><p>Napełnij środkową probówkę jednym kolorem z bocznych probówek.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Równowaga kolorów</h3><b>Odblokujesz na poziomie 100 w głównej grze</b><p>Wybierz probówkę i dotknij kubka w tym samym kolorze. Utrzymuj podobny poziom w obu kubkach.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Obrotowa paleta</h3><b>Odblokujesz na poziomie 150 w głównej grze</b><p>Wybierz probówkę i ustaw pod dyszą zagłębienie w tym samym kolorze.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Ścieżki farb</h3><b>Odblokujesz na poziomie 200 w głównej grze</b><p>Obróć zawory, a potem dotknij probówki z farbą, aby ją wysłać.</p></div></div>
+</div></section>
+<section class="help" id="support-pl"><div><h2>Pomoc</h2>
+<details><summary>Gdzie znajdę światy premium?</summary><p>Dotknij globu z koroną na ekranie głównym, aby otworzyć Miasta, Muzea i Kraje. To dodatkowe trasy poza 10 000 poziomów.</p></details>
+<details><summary>Jak przywrócić zakupy?</summary><p>Na pierwotnym koncie wybierz w sklepie opcję przywrócenia zakupów. Obejmuje grę bez reklam i światy premium, ale nie zużywalne pakiety monet.</p></details>
+<details><summary>Czy mogę zmienić urządzenie?</summary><p>Użyj tego samego konta iCloud na iOS lub profilu Gier Play na Androidzie. Dostępny zapis w chmurze obejmuje pięć trybów. Brak przenoszenia między platformami.</p></details>
+<details><summary>Które reklamy znikają?</summary><p>Reklamy między poziomami. Filmy z nagrodami pozostają opcjonalne.</p></details>
+<details><summary>Czy mogę grać offline?</summary><p>Tak. Zakupy, reklamy i synchronizacja wymagają internetu.</p></details>
+<details><summary>Co robić między poziomami?</summary><p>Sprawdź mapę w pracowni, ukończ obrazy do galerii i zbieraj nagrody za pięć codziennych zadań.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Napisz do nas</h2><p>Podaj model urządzenia, wersję gry, tryb i poziom.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#pl">Polityka prywatności</a></footer>
+</article>
+
+<article id="sv" lang="sv" dir="ltr" data-language="Språk">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Spelguide</h1>
+<ul><li><strong>10 000</strong>Nivåer</li><li><strong>5</strong>Spellägen</li><li><strong>20</strong>Språk</li></ul>
+<div class="actions"><a class="primary" href="#support-sv">Support</a><a href="privacy.html#sv">Integritetspolicy</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-sv">
+<h2>Spellägen</h2><p>Varje läge har 2 000 nivåer. Nå nivåerna nedan i klassiskt läge för att låsa upp de andra lägena.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Klassiskt</h3><b>20 världar</b><p>Häll den översta färgen i ett tomt rör eller på samma färg. Sortera varje färg i ett eget rör. Be om en ledtråd eller ångra ett drag om du fastnar.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Färgkittel</h3><b>Låses upp på nivå 50 i huvudspelet</b><p>Fyll det stora mittröret med en färg från sidorören.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Färgbalans</h3><b>Låses upp på nivå 100 i huvudspelet</b><p>Välj ett rör och tryck på koppen med samma färg. Håll kopparna ungefär lika fulla.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Snurrande palett</h3><b>Låses upp på nivå 150 i huvudspelet</b><p>Välj ett rör och vrid gropen med samma färg till munstycket.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Färgvägar</h3><b>Låses upp på nivå 200 i huvudspelet</b><p>Vrid ventilerna och tryck sedan på ett rör med färg för att skicka den.</p></div></div>
+</div></section>
+<section class="help" id="support-sv"><div><h2>Support</h2>
+<details><summary>Var finns premiumvärldarna?</summary><p>Tryck på jordgloben med krona på hemskärmen för Städer, Museer och Länder. Dessa resor tillkommer utöver de 10 000 nivåerna.</p></details>
+<details><summary>Hur återställer jag köp?</summary><p>Välj Återställ köp i butiken med det ursprungliga kontot. Det gäller reklamfritt spel och premiumvärldar, men inte förbrukningsbara myntpaket.</p></details>
+<details><summary>Kan jag byta enhet?</summary><p>Använd samma iCloud-konto på iOS eller Play Spel-profil på Android. Tillgängliga molnsparningar omfattar alla fem lägen. Byte mellan plattformar stöds inte.</p></details>
+<details><summary>Vilken reklam tas bort?</summary><p>Reklam mellan nivåer försvinner. Belöningsvideor är fortfarande valfria.</p></details>
+<details><summary>Kan jag spela offline?</summary><p>Ja. Köp, reklam och synkronisering kräver internet.</p></details>
+<details><summary>Vad kan jag göra mellan nivåerna?</summary><p>Se kartan i ateljén, måla klart tavlor till galleriet och få belöningar för fem dagliga uppdrag.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Kontakta supporten</h2><p>Ange enhetsmodell, spelversion, läge och nivå.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#sv">Integritetspolicy</a></footer>
+</article>
+
+<article id="id" lang="id" dir="ltr" data-language="Bahasa">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Panduan bermain</h1>
+<ul><li><strong>10.000</strong>Level</li><li><strong>5</strong>Mode permainan</li><li><strong>20</strong>Bahasa</li></ul>
+<div class="actions"><a class="primary" href="#support-id">Bantuan</a><a href="privacy.html#id">Kebijakan privasi</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-id">
+<h2>Mode permainan</h2><p>Setiap mode berisi 2.000 level. Capai level berikut di mode Klasik untuk membuka mode lainnya.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Klasik</h3><b>20 dunia</b><p>Pindahkan cat teratas ke tabung kosong atau ke warna yang sama. Pisahkan tiap warna ke tabung tersendiri. Jika buntu, gunakan petunjuk atau batalkan langkah terakhir.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Kuali cat</h3><b>Terbuka di level 50 dalam permainan utama</b><p>Isi tabung besar di tengah dengan satu warna dari tabung samping.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Keseimbangan warna</h3><b>Terbuka di level 100 dalam permainan utama</b><p>Pilih tabung lalu ketuk cangkir yang warnanya sama. Jaga isi kedua cangkir hampir sama.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Palet berputar</h3><b>Terbuka di level 150 dalam permainan utama</b><p>Pilih tabung lalu putar cekungan yang warnanya sama ke bawah nosel.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Jalur cat</h3><b>Terbuka di level 200 dalam permainan utama</b><p>Putar katup, lalu ketuk tabung sumber untuk mengirim catnya.</p></div></div>
+</div></section>
+<section class="help" id="support-id"><div><h2>Bantuan</h2>
+<details><summary>Di mana dunia premium?</summary><p>Ketuk ikon globe bermahkota di layar utama untuk membuka Kota, Museum, dan Negara. Rute ini di luar 10.000 level.</p></details>
+<details><summary>Bagaimana memulihkan pembelian?</summary><p>Gunakan akun pembelian awal lalu pilih Pulihkan Pembelian di toko. Fitur bebas iklan dan dunia premium bisa dipulihkan, kecuali paket koin yang habis dipakai.</p></details>
+<details><summary>Bisa ganti perangkat?</summary><p>Gunakan akun iCloud yang sama di iOS atau profil Play Game yang sama di Android. Simpanan cloud yang tersedia mencakup kelima mode. Transfer lintas platform tidak didukung.</p></details>
+<details><summary>Iklan apa yang dihapus?</summary><p>Iklan antarlevel dihapus. Video berhadiah tetap opsional.</p></details>
+<details><summary>Bisa bermain offline?</summary><p>Bisa. Pembelian, iklan, dan sinkronisasi memerlukan internet.</p></details>
+<details><summary>Apa yang bisa dilakukan antarlevel?</summary><p>Lihat peta di studio, selesaikan lukisan untuk galeri, dan dapatkan hadiah dari lima tugas harian.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Hubungi dukungan</h2><p>Sertakan model perangkat, versi game, mode, dan nomor level.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#id">Kebijakan privasi</a></footer>
+</article>
+
+<article id="vi" lang="vi" dir="ltr" data-language="Ngôn ngữ">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>Hướng dẫn chơi</h1>
+<ul><li><strong>10.000</strong>Màn chơi</li><li><strong>5</strong>Chế độ chơi</li><li><strong>20</strong>Ngôn ngữ</li></ul>
+<div class="actions"><a class="primary" href="#support-vi">Hỗ trợ</a><a href="privacy.html#vi">Chính sách quyền riêng tư</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-vi">
+<h2>Chế độ chơi</h2><p>Mỗi chế độ có 2.000 màn. Đạt các mốc sau ở chế độ Cổ điển để mở các chế độ khác.</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>Cổ điển</h3><b>20 thế giới</b><p>Chuyển lớp sơn trên cùng sang ống trống hoặc lên màu giống nó. Gom mỗi màu vào một ống riêng. Nếu bí, hãy dùng gợi ý hoặc hoàn tác bước vừa rồi.</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>Vạc sơn</h3><b>Mở khóa ở màn 50 trong trò chơi chính</b><p>Đổ một màu từ các ống bên cạnh vào đầy ống lớn ở giữa.</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>Cân bằng màu</h3><b>Mở khóa ở màn 100 trong trò chơi chính</b><p>Chọn một ống rồi chạm vào cốc cùng màu. Giữ mức sơn của hai cốc gần bằng nhau.</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>Bảng màu xoay</h3><b>Mở khóa ở màn 150 trong trò chơi chính</b><p>Chọn một ống rồi xoay hốc cùng màu đến dưới vòi.</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>Đường ống sơn</h3><b>Mở khóa ở màn 200 trong trò chơi chính</b><p>Xoay các van, rồi chạm vào ống nguồn để gửi sơn.</p></div></div>
+</div></section>
+<section class="help" id="support-vi"><div><h2>Hỗ trợ</h2>
+<details><summary>Thế giới cao cấp ở đâu?</summary><p>Chạm vào quả địa cầu có vương miện ở màn hình chính để vào Thành phố, Bảo tàng và Quốc gia. Các hành trình này nằm ngoài 10.000 màn chơi.</p></details>
+<details><summary>Khôi phục giao dịch thế nào?</summary><p>Đăng nhập tài khoản đã mua và chọn Khôi phục giao dịch ở cửa hàng. Có thể khôi phục tính năng bỏ quảng cáo và thế giới cao cấp, trừ gói xu tiêu hao.</p></details>
+<details><summary>Tôi có thể đổi thiết bị không?</summary><p>Dùng cùng tài khoản iCloud trên iOS hoặc hồ sơ Play Games trên Android. Bản lưu đám mây nếu có bao gồm cả năm chế độ. Không hỗ trợ chuyển giữa hai nền tảng.</p></details>
+<details><summary>Loại quảng cáo nào được bỏ?</summary><p>Quảng cáo giữa các màn. Bạn vẫn có thể tự chọn xem video nhận thưởng.</p></details>
+<details><summary>Có thể chơi ngoại tuyến không?</summary><p>Có. Giao dịch, quảng cáo và đồng bộ cần internet.</p></details>
+<details><summary>Có thể làm gì giữa các màn?</summary><p>Xem bản đồ trong xưởng, hoàn thành tranh cho bộ sưu tập và nhận thưởng từ năm nhiệm vụ mỗi ngày.</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>Liên hệ hỗ trợ</h2><p>Cho biết mẫu thiết bị, phiên bản trò chơi, chế độ và số màn.</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#vi">Chính sách quyền riêng tư</a></footer>
+</article>
+
+<article id="th" lang="th" dir="ltr" data-language="ภาษา">
+<div class="hero">
+<div><bdi class="version">Paintlet 1.1.0</bdi>
+<h1>วิธีเล่น</h1>
+<ul><li><strong>10,000</strong>ด่าน</li><li><strong>5</strong>โหมดเกม</li><li><strong>20</strong>ภาษา</li></ul>
+<div class="actions"><a class="primary" href="#support-th">ช่วยเหลือ</a><a href="privacy.html#th">นโยบายความเป็นส่วนตัว</a></div></div>
+<img src="assets/paintlet_painter.webp" width="360" height="360" alt="">
+</div>
+<section id="how-to-play-th">
+<h2>โหมดเกม</h2><p>แต่ละโหมดมี 2,000 ด่าน เล่นโหมดคลาสสิกให้ถึงด่านที่ระบุเพื่อปลดล็อกโหมดอื่น</p>
+<div class="modes">
+<div class="mode"><img src="assets/tubes.png" width="110" height="110" alt=""><div><h3>คลาสสิก</h3><b>20 โลก</b><p>เทสีชั้นบนสุดลงหลอดว่างหรือลงบนสีเดียวกัน แยกสีแต่ละสีลงหลอดของตัวเอง หากติดขัดให้ใช้คำใบ้หรือย้อนตาล่าสุด</p></div></div>
+<div class="mode"><img src="assets/cauldron.webp" width="110" height="110" alt=""><div><h3>หม้อสี</h3><b>ปลดล็อกเมื่อถึงด่าน 50 ในเกมหลัก</b><p>เทสีเดียวจากหลอดด้านข้างให้เต็มหลอดใหญ่ตรงกลาง</p></div></div>
+<div class="mode"><img src="assets/balance.webp" width="110" height="110" alt=""><div><h3>สมดุลสี</h3><b>ปลดล็อกเมื่อถึงด่าน 100 ในเกมหลัก</b><p>เลือกหลอดแล้วแตะถ้วยที่สีตรงกัน รักษาระดับของทั้งสองถ้วยให้ใกล้เคียงกัน</p></div></div>
+<div class="mode"><img src="assets/palette.webp" width="110" height="110" alt=""><div><h3>จานสีหมุน</h3><b>ปลดล็อกเมื่อถึงด่าน 150 ในเกมหลัก</b><p>เลือกหลอดแล้วหมุนหลุมที่สีตรงกันมาไว้ใต้หัวจ่าย</p></div></div>
+<div class="mode"><img src="assets/pipes.webp" width="110" height="110" alt=""><div><h3>เส้นทางสี</h3><b>ปลดล็อกเมื่อถึงด่าน 200 ในเกมหลัก</b><p>หมุนวาล์ว แล้วแตะหลอดต้นทางเพื่อส่งสี</p></div></div>
+</div></section>
+<section class="help" id="support-th"><div><h2>ช่วยเหลือ</h2>
+<details><summary>โลกพรีเมียมอยู่ที่ไหน</summary><p>แตะรูปลูกโลกสวมมงกุฎบนหน้าหลักเพื่อเปิดเมือง พิพิธภัณฑ์ และประเทศ เส้นทางเหล่านี้แยกจาก 10,000 ด่าน</p></details>
+<details><summary>กู้คืนการซื้ออย่างไร</summary><p>ใช้บัญชีเดิมแล้วเลือกกู้คืนการซื้อในร้านค้า กู้คืนการปิดโฆษณาและโลกพรีเมียมได้ ยกเว้นแพ็กเหรียญแบบใช้แล้วหมดไป</p></details>
+<details><summary>เปลี่ยนอุปกรณ์ได้ไหม</summary><p>ใช้บัญชี iCloud เดิมบน iOS หรือโปรไฟล์ Play Games เดิมบน Android ข้อมูลบนคลาวด์ที่มีจะครอบคลุมทั้งห้าโหมด ไม่รองรับการย้ายข้ามระบบ</p></details>
+<details><summary>ปิดโฆษณาแบบใดบ้าง</summary><p>ปิดโฆษณาระหว่างด่าน วิดีโอรับรางวัลยังเลือกดูได้ตามต้องการ</p></details>
+<details><summary>เล่นแบบออฟไลน์ได้ไหม</summary><p>ได้ การซื้อ โฆษณา และการซิงค์ต้องใช้อินเทอร์เน็ต</p></details>
+<details><summary>ทำอะไรได้บ้างระหว่างด่าน</summary><p>ดูแผนที่ในสตูดิโอ วาดภาพให้เสร็จเพื่อเก็บในแกลเลอรี และรับรางวัลจากห้าภารกิจรายวัน</p></details>
+</div><aside><img src="assets/atelier.png" width="72" height="72" alt=""><h2>ติดต่อทีมช่วยเหลือ</h2><p>โปรดแจ้งรุ่นอุปกรณ์ เวอร์ชันเกม โหมด และเลขด่าน</p>
+<a class="primary" dir="ltr" href="mailto:uygulamadunyasi26@gmail.com?subject=Paintlet%20Support">uygulamadunyasi26@gmail.com</a></aside></section>
+<div class="stores"><a href="https://apps.apple.com/app/id6785074938">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.denizece.paintlet">Google Play ↗</a></div>
+<footer><bdi>© 2026 Paintlet · Can Can Studio</bdi><a href="privacy.html#th">นโยบายความเป็นส่วนตัว</a></footer>
+</article>
+</main>
 </body>
 </html>
